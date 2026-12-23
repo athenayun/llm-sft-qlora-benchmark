@@ -1,0 +1,13 @@
+model: Qwen/Qwen2.5-1.5B-Instruct
+method: lora
+train_samples: 500
+validation_samples: 100
+test_samples: 200
+seed: 42
+max_length: 1024
+epochs: 1
+batch_size: 1
+gradient_accumulation: 8
+learning_rate: 0.0002
+rank: 8
+output: outputs/lora
